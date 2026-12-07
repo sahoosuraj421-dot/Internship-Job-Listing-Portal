@@ -331,7 +331,7 @@ Open **`http://localhost:5173`** in your browser!
 
 ## API Reference
 
-Base URL: `http://localhost:5000/api/v1`  
+Base URL: `http://localhost:5000/api/v1`
 All error responses follow `{ "success": false, "message": "..." }`.
 
 ### Public & Uploads
