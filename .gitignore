@@ -4,5 +4,4 @@ dist
 backend/uploads
 .venv
 backend/.venv
-Output
 package-lock.json
